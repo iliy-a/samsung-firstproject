@@ -1,0 +1,92 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+div.wrapper>div.explor{
+    width: 100%;
+    height:auto;
+    margin-top: 50px;
+    padding-top: 10px;
+    position: relative;
+}
+div.wrapper>div.explor>div.tex{
+    width:fit-content;
+    height:auto;
+
+    margin: 0 auto;
+    
+}
+div.wrapper>div.explor>div.tex>p{
+    font-size: 45px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 550;
+
+}
+div.wrapper>div.explor>div.tex>div{
+    width:0;
+    height: 2px;
+    background-color: black;
+    transition: 200ms;
+}
+div.wrapper>div.explor>div.tex:hover>div{
+    width: 100%;
+}
+div.wrapper>div.explor>div.tex>p:hover{
+color: rgb(69, 69, 69);
+}
+div.wrapper>div.explor>div.img{
+    width: 684px;
+    height: 684px;
+    margin-left: 70px;
+    margin-top: 40px;
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+div.wrapper>div.explor>div.img:hover>img{
+    transform: scale(1.1, 1.1);
+}
+
+
+div.wrapper>div.explor>div.img>img{
+    border-radius: 20px;
+    transition: 200ms;
+}
+div.wrapper>div.explor>div.menu{
+    width: 50%;
+    height: 600px;
+    display: inline-block;
+    position: absolute;
+    bottom:35px;
+    right:0;
+}
+div.wrapper>div.explor>div.menu>ul{
+    width: 100%;
+    height: auto;
+}
+div.wrapper>div.explor>div.menu>ul>li{
+    display: block;
+    width: 100%;
+    height:auto;
+    padding-top:30px;
+    margin-top: 50px;
+    padding-left: 30px;
+}
+div.wrapper>div.explor>div.menu>ul>li>a{
+    width: fit-content;
+    color: black;
+    font-size: 25px;
+    font-weight: 600;
+}
+div.wrapper>div.explor>div.menu>ul>li>a>div{
+width:0;
+height: 2px;
+background-color: black;
+transition: 200ms;
+}
+div.wrapper>div.explor>div.menu>ul>li:hover>a>div{
+    width: 90%;
+}

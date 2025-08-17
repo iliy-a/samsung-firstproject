@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+div.wrapper>div.khaki{
+    width: 90%;
+    height:auto;
+    background-color:#f2efea;
+    margin-top: 100px;
+    margin-left:calc(50% - 90% /2);
+    border-radius: 20px;
+}
+div.wrapper>div.khaki>div.tv{
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 45px;
+}
+div.wrapper>div.khaki>div.tv>p{
+display: inline-block;
+width: fit-content;
+height: auto;
+
+font-size: 35px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+div.wrapper>div.khaki>div.sad{
+    width: 100%;
+    height:auto;
+}
+div.wrapper>div.khaki>div.sad>ul{
+    width:inherit;
+    height: inherit;
+    text-align: center;
+    margin-top: 10px;
+    padding-top:10px;
+}
+div.wrapper>div.khaki>div.sad>ul>li{
+    display: inline-block;
+    margin: 0 20px;
+    transition: 2000ms;
+
+
+}
+
+div.wrapper>div.khaki>div.sad>ul:hover>li{
+    display: inline-block;
+
+    margin: 0 20px;
+    border-radius: 10px;
+    border: 2px dashed black;
+}
+
+div.wrapper>div.khaki>div.sad>ul>li>a{
+    font-size: 18px;
+    color: black;
+}
+div.wrapper>div.khaki>div.sad>ul>li>a>div{
+    width: 0;
+    height: 2px;
+    background-color: black;
+    transition: 200ms;
+}
+div.wrapper>div.khaki>div.sad>ul>li>a:hover>div{
+    width: 100%;
+    color: black;
+}
+div.wrapper>div.khaki>div.tvimg{
+    width: 50%;
+    height:auto;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+div.wrapper>div.khaki>div.save{
+    width: 100%;
+    height:auto;
+
+}
+div.wrapper>div.khaki>div.save>p{
+    width: fit-content;
+    height: auto;
+
+    margin: 0 auto;
+    font-size: 45px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 40px;
+}
+div.wrapper>div.khaki>div.save>p.b{
+    width: fit-content;
+    height: auto;
+
+    font-size: 17px;
+    color: rgb(87, 87, 87);
+}
+div.wrapper>div.khaki>div.save>a{
+    width: fit-content;
+    height:30px;
+    background-color: black;
+    color: whitesmoke;
+    display: inline-block;
+    margin-left: 47%;
+    margin-top: 10px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 5px;
+}
+div.wrapper>div.khaki>div.save>a:hover{
+    background-color: rgb(74, 74, 74);
+}

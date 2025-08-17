@@ -1,0 +1,379 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+div.wrapper>div.text{
+  width: 100%;
+  height: auto;
+  text-align: center;
+}
+div.wrapper>div.text>p{
+    width:700px;
+    height:50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0 auto;
+    padding-top:3px;
+    font-size: 35px;
+
+}
+div.wrapper>div.text>div.for{
+    width: 100%;
+    height: auto;
+}
+div.wrapper>div.text>div.for>ul{
+    width: inherit;
+    height: auto;
+}
+div.wrapper>div.text>div.for>ul>li{
+    width: fit-content;
+    height: auto;
+
+    padding: 5px;
+    margin: 10px;
+    display: inline-block;
+}
+
+
+div.wrapper>div.text>div.for>ul>li>a{
+    font-size: 18px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+color: black;
+}
+div.wrapper>div.text>div.for>ul>li:hover>a{
+    color: rgb(82, 82, 82);
+    border: 2px dashed black;
+   }
+   div.wrapper>div.text>div.for>ul>li>a>div{
+    width:0;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    transition: 500ms;
+   }
+   div.wrapper>div.text>div.for>ul>li>a:hover>div{
+    width:100%;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+   }
+
+
+   div.wrapper>div.text>div.img>div.img2>div.font{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+   }
+
+   div.wrapper>div.text>div.img{
+    width: 100%;
+    height: auto;
+    display:block;
+   }
+   div.wrapper>div.text>div.img>div.img2{
+    width: 430px;
+    height: 330px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 1px solid rgb(174, 174, 174);
+    display: inline-block;
+    vertical-align: top;
+    position: relative;
+
+   }
+   div.wrapper>div.text>div.img>div.img2>img{
+    object-fit: cover;
+    margin-top: 60px;
+    width: 201px;
+    height: 151px;
+    transition: 200;
+   }
+   div.wrapper>div.text>div.img>div.img2:hover>img{
+    transform: scale(1.1 , 1.1);
+   }
+
+
+
+   div.wrapper>div.text>div.img>div.img2>div.w{
+    color: blue;
+    padding-top: 10px;
+   }
+   div.wrapper>div.text>div.img>div.img2>div.mo{
+    width: fit-content;
+    padding: 10px;
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 20px;
+    display: inline-block;
+    position: absolute;
+    left:160px;
+    top: 240px;
+    transform: translateY(45px);
+    transition: 200ms;
+    opacity:0 ;
+
+   }
+
+
+
+   div.wrapper>div.text>div.img>div.img2:hover>div.mo{
+    transform: translateY(0);
+    opacity: 1;
+   }
+
+
+
+   div.wrapper>div.text>div.img>div.img3{
+    width: 430px;
+    height: 330px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 1px solid rgb(174, 174, 174);
+    display: inline-block;
+    vertical-align: top;
+
+   }
+   div.wrapper>div.text>div.img>div.img3>img{
+        object-fit: cover;
+        margin-top: 60px;
+        width: 201px;
+        height: 151px;
+        transition: 200;
+       }
+       div.wrapper>div.text>div.img>div.img3:hover>img{
+        transform: scale(1.1 , 1.1);
+       }
+       div.wrapper>div.text>div.img>div.img3>div.font2{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+       }
+       div.wrapper>div.text>div.img>div.img3>div.w2{
+        padding: 15px;
+        color: blue;
+        padding-top:10px;
+
+       }
+       div.wrapper>div.text>div.img>div.img3>div.mo2{
+        width: fit-content;
+        padding: 15px;
+        background-color: black;
+        color: whitesmoke;
+        border-radius: 20px;
+        display: inline-block;
+        position: absolute;
+        right: 790px;
+        top: 1200px;
+        transform: translateY(70px);
+        transition: 200ms;
+        opacity: 0;
+       }
+       div.wrapper>div.text>div.img>div.img3:hover>div.mo2{
+        transform: rotateY(0);
+        opacity: 1;
+       }
+    
+
+       div.wrapper>div.text>div.img>div.img4{
+        width: 430px;
+        height: 330px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 10px;
+        border: 1px solid rgb(174, 174, 174);
+        display: inline-block;
+        vertical-align: top;
+       }
+       div.wrapper>div.text>div.img>div.img4>img{
+        object-fit: cover;
+        margin-top: 60px;
+        width: 201px;
+        height: 151px;
+        transition: 200;
+       }
+       div.wrapper>div.text>div.img>div.img4:hover>img{
+        transform: scale(1.1 , 1.1);
+       }
+       div.wrapper>div.text>div.img>div.img4>div.font3{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+       }
+
+
+       div.wrapper>div.text>div.img>div.img4>div.w3{
+        padding: 15px;
+        color: blue;
+        padding-top:10px;
+
+       }
+       div.wrapper>div.text>div.img>div.img4>div.mo3{
+
+        width: fit-content;
+        padding: 15px;
+        background-color: black;
+        color: whitesmoke;
+        border-radius: 20px;
+        display: inline-block;
+        position: absolute;
+        left: 1220px;
+        top: 1200px;
+        transform: translateY(40px);
+        transition: 200ms;
+        opacity: 0;
+       }
+       div.wrapper>div.text>div.img>div.img4:hover>div.mo3{
+        transform: rotateY(0);
+        opacity: 1;
+       }
+    
+
+       div.wrapper>div.text>div.img>div.img5{
+        width: 430px;
+        height: 330px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 10px;
+        border: 1px solid rgb(174, 174, 174);
+        display: inline-block;
+        vertical-align: top;
+        margin-top: 5px;
+       }
+       div.wrapper>div.text>div.img>div.img5>img{
+        object-fit: cover;
+        margin-top: 60px;
+        width: 201px;
+        height: 151px;
+        transition: 200;
+       }
+    div.wrapper>div.text>div.img>div.img5:hover>img{
+     transform: scale(1.1 , 1.1);
+    }
+    div.wrapper>div.text>div.img>div.img5>div.font4{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+       }
+
+       div.wrapper>div.text>div.img>div.img5>div.w4{
+        padding: 15px;
+        color: blue;
+        padding-top:10px;
+
+       }
+
+       div.wrapper>div.text>div.img>div.img5>div.mo4{
+
+        width: fit-content;
+        padding: 15px;
+        background-color: black;
+        color: whitesmoke;
+        border-radius: 20px;
+        display: inline-block;
+        position: absolute;
+        right: 1230px;
+        top: 1530px;
+        transform: translateY(50px);
+        transition: 200ms;
+        opacity: 0;
+        transition: 200ms;
+       }
+       div.wrapper>div.text>div.img>div.img5:hover>div.mo4{
+        transform: rotateY(0);
+        opacity: 1;
+       }
+
+
+       div.wrapper>div.text>div.img>div.img6{
+        width: 430px;
+        height: 330px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 10px;
+        border: 1px solid rgb(174, 174, 174);
+        display: inline-block;
+        vertical-align: top;
+        margin-top: 5px;
+       }
+       div.wrapper>div.text>div.img>div.img6>img{
+        object-fit: cover;
+        margin-top: 60px;
+        width: 201px;
+        height: 151px;
+        transition: 200;
+       }
+       div.wrapper>div.text>div.img>div.img6:hover>img{
+        transform: scale(1.1 , 1.1);
+       }
+       div.wrapper>div.text>div.img>div.img6>div.font5{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+       }
+
+       div.wrapper>div.text>div.img>div.img6>div.w5{
+        padding: 15px;
+        color: blue;
+        padding-top:10px;
+
+       }
+       div.wrapper>div.text>div.img>div.img6>div.mo5{
+
+        width: fit-content;
+        padding: 15px;
+        background-color: black;
+        color: whitesmoke;
+        border-radius: 20px;
+        display: inline-block;
+        position: absolute;
+        left:780px;
+        top: 1530px;
+        transform: translateY(50px);
+        transition: 200ms;
+        opacity: 0;
+        transition: 200ms;
+       }
+
+       div.wrapper>div.text>div.img>div.img6:hover>div.mo5{
+        transform: rotateY(0);
+        opacity: 1;
+       }
+
+
+
+       div.wrapper>div.text>div.img>div.img7{
+        width: 430px;
+        height: 330px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 10px;
+        border: 1px solid rgb(174, 174, 174);
+        display: inline-block;
+        vertical-align: top;
+        margin-top: 5px;
+       }
+       div.wrapper>div.text>div.img>div.img7>img{
+        object-fit: cover;
+        margin-top: 60px;
+        width: 201px;
+        height: 151px;
+        transition: 200;
+       }
+       div.wrapper>div.text>div.img>div.img7:hover>img{
+        transform: scale(1.1 , 1.1);
+       }
+       div.wrapper>div.text>div.img>div.img7>div.font6{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+       }
+
+       div.wrapper>div.text>div.img>div.img7>div.w6{
+        padding: 15px;
+        color: blue;
+        padding-top:10px;
+
+       }
+       div.wrapper>div.text>div.img>div.img7>div.mo6{
+
+        width: fit-content;
+        padding: 15px;
+        background-color: black;
+        color: whitesmoke;
+        border-radius: 20px;
+        display: inline-block;
+        position: absolute;
+        right:360px;
+        top: 1530px;
+        transform: translateY(50px);
+        transition: 200ms;
+        opacity: 0;
+        transition: 200ms;
+       }
+       div.wrapper>div.text>div.img>div.img7:hover>div.mo6{
+        transform: rotateY(0);
+        opacity: 1;
+       }

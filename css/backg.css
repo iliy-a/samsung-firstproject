@@ -1,0 +1,32 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+div.wrapper>div.backg{
+    width: 100%;
+    height:auto;
+    margin-top: 40px;
+}
+div.wrapper>div.backg>div.img{
+    width: 1440px;
+    height: 217px;
+    background-color: blue;
+    margin: 0 auto;
+    background-image: url(../img2/1440-x-217-banner-desktop-V5.jpg);
+    background-size: cover;
+    text-align: center;
+}
+div.wrapper>div.backg>div.img>a{
+    background-color: rgb(0, 0, 0);
+    width: fit-content;
+    padding: 10px;
+    display: inline-block;
+    margin-top:170px;
+    color: whitesmoke;
+    border-radius: 20px;
+}
+div.wrapper>div.backg>div.img>a:hover{
+    background-color: rgb(68, 68, 68);
+}

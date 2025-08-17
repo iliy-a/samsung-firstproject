@@ -1,0 +1,82 @@
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile{
+    width: 700px;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 55px;
+    left: 280px;
+    border-radius: 0 0 20px  20px;
+    padding-top: 20px;
+    padding-left: 15px;
+    z-index: 2;
+    display: none;
+    border-top: 1px solid rgb(117, 117, 117);
+}
+div.wrapper>div.menu>div.left>nav>ul>li:hover>div.mobile{
+    display: block;
+}
+
+
+
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>ul{
+    width: 40%;
+    height: 470px;
+    border-right: 2px solid rgb(175, 175, 175);
+    display: inline-block;
+
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>ul>li{
+    display: block;
+    margin-left: 5px;
+    margin-top: 15px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>ul>li>a{
+    color:rgb(138, 138, 138);
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>ul>li>a:hover{
+    color: black;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>div.img{
+    width:57%;
+    height: 450px;
+    display: inline-block;
+    position: absolute;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>div.img>ul{
+    width: 100%;
+    height: 100%;
+    padding-top: 40px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>div.img>ul>li{
+    width: 30%;
+    height: 130px;
+    background-color:rgb(171, 171, 171);
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 7px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 184, 184);
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>div.img>ul>li>a>img{
+ width: 80%;
+ padding-left: 10px;
+
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>div.img>ul>li>div.tex{
+    text-align: center;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.mobile>div.img>ul>li>div.tex>a{
+    text-align: center;
+    font-size: 11px;
+    color: rgb(34, 34, 34);
+    font-family: Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.acc{
+    width: 1120px;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    left: 100px;
+    top: 55px;
+    border-radius: 0 0 10px  10px;
+    padding-top: 20px;
+    padding-left: 15px;
+    display:n;
+    z-index: 2;
+    padding-left: 10px;
+    border-top: 1px solid rgb(92, 92, 92);
+    display: none;
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li:hover>div.acc{
+display: block;
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.acc>ul{
+    width: 19%;
+    height: 225px;
+    display: inline-block;
+    vertical-align: top;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.acc>ul>li{
+    margin-top:10px ;
+    
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.acc>ul>li>a{
+    color:rgb(123, 123, 123);
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.acc>ul>li>a:hover{
+    color: black;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.acc>ul>li>p{
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

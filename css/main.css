@@ -1,0 +1,327 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+div.wrapper>div.menu{
+width: 100%;
+height:200px;
+margin-top: 15px;
+}
+div.wrapper>div.menu>div.samic{
+    width:fit-content;
+    height:auto;
+    margin-left: 35px;
+    display: inline-block;
+    vertical-align: top;
+}
+div.wrapper>div.menu>div.left{
+    width: 50%;
+    height:auto;
+    display: inline-block;
+    vertical-align: top;
+    padding-left: 60px;
+
+}
+div.wrapper>div.menu>div.left>nav{
+    width: 100%;
+    height: inherit;
+}
+div.wrapper>div.menu>div.left>nav>ul{
+    width: 100%;
+    height: inherit;
+}
+div.wrapper>div.menu>div.left>nav>ul>li{
+    width:fit-content;
+    display: inline-block;
+    height: 50px;
+padding-top: 2px;
+    margin-left: 10px;
+
+}
+div.wrapper>div.menu>div.left>nav>ul>li>a{
+    color: rgb(0, 0, 0);
+    font-family: 'Times New Roman', Times, serif;
+    width: 100%;
+    height:30px;
+    display: inline-block;
+    margin-top:3px;
+    transition: 100ms;
+
+    padding-top: 5px;
+    
+}
+div.wrapper>div.menu>div.left>nav>ul>li:hover>a{
+ background-color: black;
+ color: azure;
+ border-radius: 10px;
+}
+div.wrapper>div.menu>div.right{
+    width: 28%;
+    height: auto;
+    display: inline-block;
+    vertical-align: top;
+    padding-left: 120px;
+}
+div.wrapper>div.menu>div.right>nav{
+    width: 100%;
+    height: inherit;
+}
+div.wrapper>div.menu>div.right>nav>ul{
+    width: 100%;
+    height: inherit;
+}
+div.wrapper>div.menu>div.right>nav>ul>li{
+    width:fit-content;
+    height: 45px;
+    display: inline-block;
+ 
+    padding-top:10px;
+    margin-left: 4px;
+}
+div.wrapper>div.menu>div.right>nav>ul>li>a{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    width: 100%;
+    height: 100%;
+
+    padding: 2px;
+    transition: 100ms;
+}
+
+div.wrapper>div.menu>div.right>nav>ul>li:hover>a{
+    background-color:black;
+    color: aliceblue;
+    border-radius: 7px;
+}
+
+
+
+div.wrapper>div.menu>div.icon{
+    width:11%;
+    height:inherit;
+    display: inline-block;
+    vertical-align: top;
+}
+div.wrapper>div.menu>div.icon>div.cart{
+    width: 50px;
+    height:auto;
+    font-size: 23px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+}
+div.wrapper>div.menu>div.icon>div.search{
+    width: 50px;
+    height: auto;
+    display: inline-block;
+    vertical-align: top;
+    font-size: 23px;
+    text-align: center;
+}
+div.wrapper>div.menu>div.icon>div.contact{
+    width: 50px;
+    height: auto;
+    display: inline-block;
+    vertical-align: top;
+    font-size: 23px;
+    text-align: center; 
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box{
+    width: 1300px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    left: 110px;
+    top: 55px;
+    border-radius: 0 0 10px  10px;
+    padding-top: 20px;
+    padding-left: 15px;
+    display:none;
+    z-index: 2;
+    border-top: 1px solid rgb(91, 91, 91);
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li:hover>div.box{
+    display: block;
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>ul{
+width: inherit;
+height:auto;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>ul>li{
+width:fit-content;
+padding: 8px;
+margin-top:7.5px;
+font-size: 14px;
+display: block;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>ul>li>a{
+    color: rgb(82, 82, 82);
+    font-family:'Times New Roman', Times, serif;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>ul>li>a:hover{
+    color: black;
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box2{
+    width:fit-content;
+    height: 400px;
+
+    display: inline-block;
+    position: absolute;
+    top:0;
+    left:200px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box2>ul{
+    width: inherit;
+    height: auto;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box2>ul>li{
+    width:fit-content;
+padding:7px;
+margin-top:22px;
+font-size: 14px;
+display: block;;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box2>ul>li>a{
+    color: rgb(82, 82, 82);
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box2>ul>li>a:hover{
+    color: black;
+}
+
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box2>ul>div{
+    padding-top: 15px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box3{
+    width:150px;
+    height: 400px;
+
+    display: inline-block;
+    position: absolute;
+    top:0;
+    left:400px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box3>ul{
+    width: inherit;
+    height: auto;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box3>ul>li{
+    width:fit-content;
+padding:7px;
+margin-top:40px;
+font-size: 14px;
+display: block;;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box3>ul>li>a{
+    color: rgb(82, 82, 82);
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box3>ul>li>a:hover{
+    color: black;
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box3>ul>div{
+    padding-top: 15px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box4{
+    width:200px;
+    height:400px;
+
+    display: inline-block;
+    position: absolute;
+    top:0;
+    left:550px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box4>ul{
+    width: inherit;
+    height: auto;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box4>ul>li{
+    width:fit-content;
+padding:7px;
+margin-top:40px;
+font-size: 14px;
+display: block;;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box4>ul>li>a{
+    color: rgb(81, 81, 81);
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box4>ul>li>a:hover{color: black;}
+
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box4>ul>div{
+    padding-top: 15px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box4>ul>div.d{
+    margin-left: 7px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box5{
+    width:250px;
+    height:400px;
+
+    display: inline-block;
+    position: absolute;
+    top:0;
+    left:750px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box5>ul{
+    width: inherit;
+    height: auto;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box5>ul>li{
+    width:fit-content;
+padding:4px;
+margin-top:14px;
+font-size: 14px;
+display: block;;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box5>ul>li>a{
+    color: rgb(82, 82, 82);
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box5>ul>li>a:hover{
+    color: black;
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box5>ul>div{
+    padding:15px ;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box6{
+    width:290px;
+    height:400px;
+
+    display: inline-block;
+    position: absolute;
+    top:0;
+    left:1000px;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box6>ul{
+    width: inherit;
+    height: auto;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box6>ul>li{
+    width:fit-content;
+padding:4px;
+margin-top:14px;
+font-size: 14px;
+display: block;;
+}
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box6>ul>li>a{
+    color: rgb(83, 83, 83);
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box6>ul>li>a:hover{
+    color: black;
+}
+
+div.wrapper>div.menu>div.left>nav>ul>li>div.box>div.box6>ul>div{
+    padding:15px ;
+}
+
